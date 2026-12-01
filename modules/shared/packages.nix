@@ -20,6 +20,7 @@ with pkgs;
   htop
   jq
   just
+  just-lsp
   k9s
   krew
   kubectl

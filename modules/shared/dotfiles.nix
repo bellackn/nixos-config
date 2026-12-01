@@ -132,6 +132,7 @@ in
         joygqz.todo-genie
         ms-azuretools.vscode-docker
         ms-python.python
+        ms-python.vscode-python-envs
         mtxr.sqltools
         mtxr.sqltools-driver-mssql
         mtxr.sqltools-driver-pg
