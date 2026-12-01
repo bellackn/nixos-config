@@ -84,6 +84,13 @@ in
       "mongodb-compass"
       "voicemod"
     ];
+
+    # Must be declared: with onActivation.cleanup = "uninstall", `brew bundle` tries to
+    # uninstall any installed Mac App Store app not listed here.
+    masApps = {
+      "Azure VPN Client" = 1553936137;
+      "Windows App" = 1295203466;
+    };
   };
 
   # Fully declarative dock using the latest from Nix Store
