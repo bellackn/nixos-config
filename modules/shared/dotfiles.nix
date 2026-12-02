@@ -191,6 +191,10 @@ in
         # Docker
         "[dockerfile]"."editor.defaultFormatter" = "ms-azuretools.vscode-docker";
 
+        # Just
+        # Absolute path, since VSCodium launched from the Dock doesn't inherit the Nix PATH
+        "vscode-just.lspPath" = "${pkgs.just-lsp}/bin/just-lsp";
+
         # Jenkins
         "jenkins.pipeline.linter.connector.url" =
           "http://jenkins.${localDomain}/pipeline-model-converter/validate";
