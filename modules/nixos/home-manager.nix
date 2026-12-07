@@ -24,6 +24,10 @@ in
       inherit pkgs;
     };
 
+    # claude-code is managed by Nix, not the native installer; silence its
+    # "~/.local/bin is not in your PATH" installation check.
+    sessionVariables.DISABLE_INSTALLATION_CHECKS = "1";
+
     stateVersion = "24.05";
   };
 
